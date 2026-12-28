@@ -23,13 +23,13 @@ export function CarrosselClientes({ fotos }: { fotos: FotoCliente[] }) {
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
         <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-ultra-claro">
           <span className="h-px w-8 bg-ultra" />
-          Quem já é da Ultra
+          Quem já é cliente
         </p>
         <h2
           id="titulo-clientes"
           className="mt-3 max-w-2xl font-display text-3xl uppercase leading-tight text-gelo lg:text-5xl"
         >
-          Gente de Suzano saindo daqui de <span className="text-ultra-claro">carro novo</span>.
+          Pessoas saindo daqui com seu <span className="text-ultra-claro">novo carro</span>.
         </h2>
         <p className="mt-2 max-w-xl text-gelo-fraco">
           Cada foto é uma entrega de verdade, feita na porta da loja.

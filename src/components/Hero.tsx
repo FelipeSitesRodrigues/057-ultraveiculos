@@ -35,7 +35,7 @@ export function Hero({ vendedores }: { vendedores: Vendedor[] }) {
           </p>
 
           <h1 className="revela revela-1 mt-4 font-display text-4xl uppercase leading-[0.95] text-gelo sm:text-5xl lg:text-7xl">
-            O carro certo para a sua <span className="text-ultra">próxima</span> escolha.
+            O carro certo para a sua <span className="text-ultra">escolha</span>.
           </h1>
 
           <p className="revela revela-2 mt-5 max-w-md text-base leading-relaxed text-gelo-fraco lg:text-lg">

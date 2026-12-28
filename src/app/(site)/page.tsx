@@ -32,13 +32,13 @@ const PROVAS = [
     icone: 'escudo',
   },
   {
-    titulo: 'Revisados antes da entrega',
+    titulo: 'Revisão pré-venda',
     texto: 'Inspeção completa para você rodar tranquilo',
     icone: 'lista',
   },
   {
     titulo: 'Pós-venda que atende',
-    texto: 'Suporte próximo e soluções rápidas',
+    texto: 'Suporte próximo e soluções eficazes',
     icone: 'grafico',
   },
 ] as const
